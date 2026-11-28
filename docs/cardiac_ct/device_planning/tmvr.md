@@ -4,6 +4,9 @@ title: TMVR Planning CT
 
 # TMVR Planning CT
 
+!!! warning "Not yet checked: confirm before using it for patient management (notice, 27 November 2026)"
+    Most of this page has not yet been checked against its sources: annulus sizing, the neo-LVOT threshold and simulation method, the adjacent-structure, transseptal and projection planning numbers, and the reconstruction interval. The documents they come from could not be read for the 27 November 2026 check. The gating and cardiac-cycle coverage and the circumflex artery row were checked and are correct.
+
 CT is central to TMVR candidate selection and procedure planning, with **neo-LVOT area** serving as the gatekeeper measurement for procedural feasibility. For scan protocols, see the **[Protocol Manager](https://dfergs93.github.io/radiology-protocols/ct/cardiac)**.
 
 !!! info "Acquisition"
