@@ -7,8 +7,8 @@ title: Tetralogy of Fallot
 !!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
     A check against the 2025 ACC/AHA adult congenital heart disease guideline and the ASE/SCMR 2014 repaired tetralogy imaging guideline found errors that could change management:
 
-    - **Pulmonary valve replacement:** not at RVEDVi > 150–160 mL/m² and/or RF > 40%. It is recommended for symptoms with moderate or greater pulmonary valve dysfunction (a regurgitant fraction of at least 25%, or RV pressure at least two-thirds systemic) (class 1). Without symptoms it is reasonable when that is joined by at least two of: RVESVi > 80 mL/m², RVEDV ≥ 2 × LVEDV, RVEF ≤ 46%, LVEF ≤ 50%, or falling exercise capacity (2a). Neither RVEDVi nor an RF over 40% qualifies on its own.
-    - **The CMR table:** report RVESVi and the RVEDV:LVEDV ratio beside RVEDVi, and flag RVEF ≤ 46% rather than < 40%. A regurgitant fraction of 25% or more is the moderate regurgitation that counts.
+    - **Pulmonary valve replacement:** not at RVEDVi > 150–160 mL/m² and/or RF > 40%. It is recommended for symptoms with moderate or greater pulmonary valve dysfunction (a regurgitant fraction over 25%, or RV systolic pressure more than two-thirds systemic from RVOT obstruction) (class 1). Without symptoms it is reasonable when that is joined by at least two of: RVESVi > 80 mL/m², RVEDV ≥ 2 × LVEDV, RVEF ≤ 46%, LVEF ≤ 50%, or falling exercise capacity (2a). Without symptoms, neither RVEDVi nor an RF over 40% qualifies on its own.
+    - **The CMR table:** report RVESVi and the RVEDV:LVEDV ratio beside RVEDVi, and flag RVEF ≤ 46% rather than < 40%. A regurgitant fraction over 25% is the moderate regurgitation that counts.
     - **Residual RVOT obstruction:** a Bernoulli gradient from the phase-contrast peak velocity tends to underestimate. Grade it by echo Doppler and RV pressure, and give any CMR gradient only as a minimum.
 
     Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006) and [ASE/SCMR 2014](https://doi.org/10.1016/j.echo.2013.11.009).

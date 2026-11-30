@@ -11,7 +11,7 @@ title: Fontan Circulation
     - **Collateral flow:** aortopulmonary collateral flow is pulmonary venous return − (RPA + LPA), or ascending aorta − (SVC + IVC). "Total PA flow − Fontan conduit flow" is about zero, since caval return is what fills the PAs. No source gives a normal value below 20% or a significant one above it: report collateral flow in L/min, as a percentage of systemic flow (SVC + IVC) and as a percentage of pulmonary venous return.
     - **Branch PA split:** report RPA:LPA as percentages. A difference of more than 20% between the branches (beyond 60:40 either way) is maldistribution, so an LPA:RPA ratio of 0.4 (about 29:71) is maldistribution, not balance.
     - **Ventricular EF:** no guideline gives an EF cut-off for a Fontan ventricle, so "EF > 40% is favorable" goes.
-    - **Follow-up:** CMR every 2–3 years in adolescents and adults, sooner if the clinical picture changes (AHA 2019); liver imaging and blood tests at least yearly (ACC/AHA 2025, class 1).
+    - **Follow-up:** CMR every 2–3 years in adolescents and adults and every 3 years in children, sooner if the clinical picture changes (AHA 2019), not yearly; liver imaging and blood tests at least yearly (ACC/AHA 2025, class 1).
 
     Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006), [AHA Fontan statement 2019](https://doi.org/10.1161/CIR.0000000000000696), [SCMR 2024](https://doi.org/10.1016/j.jocmr.2024.101062) and [Alsaied 2018](https://doi.org/10.1186/s12968-018-0505-4).
 

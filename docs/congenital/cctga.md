@@ -10,10 +10,10 @@ title: Congenitally Corrected TGA (ccTGA)
     - **The systemic AV valve is the tricuspid valve,** not the mitral: quantify systemic tricuspid regurgitation as systemic RV stroke volume minus aortic forward flow. The outflow obstruction that matters is LV outflow (subpulmonary) obstruction, not "subaortic stenosis"; grade it by echo Doppler, with any phase-contrast gradient only a minimum.
     - **No septostomy:** the circulation is in series, so there is no mixing problem; cyanosis comes from a VSD with pulmonary outflow obstruction. A large VSD is not "uncomplicated".
     - **Failing systemic RV:** surgical tricuspid valve replacement is recommended for severe systemic TR with symptoms while RV function is normal or mildly impaired (class 1), and is reasonable without symptoms (2a). Heart failure medication may be reasonable (2b). The double switch is rarely an option in adults.
-    - **Endocarditis prophylaxis** is for high-risk patients only: a prosthetic valve or valve repair with a prosthetic ring, previous endocarditis, cyanotic heart disease, or repair with prosthetic material in the last 6 months, or for life if a residual shunt or regurgitation remains. A VSD or abnormal valve alone does not qualify.
+    - **Endocarditis prophylaxis** before at-risk dental procedures is for high-risk patients only (ESC 2020): a prosthetic valve or valve repair with a prosthetic ring, previous endocarditis, cyanotic heart disease, or repair with prosthetic material in the last 6 months, or for life if a residual shunt or regurgitation remains. A VSD or abnormal valve alone does not qualify.
     - **Anatomy and references:** much of the anatomy below is also wrong, including the aorta's position, the coronary sinuses and how often pulmonary stenosis, dextrocardia and heterotaxy occur. One reference did not exist and has been removed; the other two are corrected.
 
-    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006) and [ESC 2020](https://doi.org/10.1093/eurheartj/ehaa554).
+    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006), [ESC 2020](https://doi.org/10.1093/eurheartj/ehaa554), [SCMR 2024](https://doi.org/10.1016/j.jocmr.2024.101062) and, for teaching, *Diagnosis and Management of Adult Congenital Heart Disease* (3rd ed., 2018).
 
 ## Overview
 
