@@ -159,6 +159,17 @@ function calcECV() {
         ecvState = {};
         return;
     }
+    // A hematocrit reported as a fraction (0.42) gave a confident, wrong band (audit, 30 November 2026).
+    if (hct < 1) {
+        result.innerHTML = '<p class="calc-error">⚠ Enter hematocrit as a percentage (e.g. 42, not 0.42).</p>';
+        ecvState = {};
+        return;
+    }
+    if (t1PreMyo <= 0 || t1PreBlood <= 0 || t1PostMyo <= 0 || t1PostBlood <= 0) {
+        result.innerHTML = '<p class="calc-error">⚠ T1 values must be greater than 0 ms.</p>';
+        ecvState = {};
+        return;
+    }
     if (t1PostMyo >= t1PreMyo || t1PostBlood >= t1PreBlood) {
         result.innerHTML = '<p class="calc-error">⚠ Post-contrast T1 must be shorter than pre-contrast T1.</p>';
         ecvState = {};
@@ -169,6 +180,12 @@ function calcECV() {
     const dR1Blood = (1 / t1PostBlood) - (1 / t1PreBlood);
     const lambda = dR1Myo / dR1Blood;
     const ecv = (1 - hct / 100) * lambda * 100;
+    // An ECV over 100% is impossible: a typo, or a T1 typed in seconds.
+    if (ecv > 100) {
+        result.innerHTML = '<p class="calc-error">⚠ Check the T1 values: this gives an ECV over 100%.</p>';
+        ecvState = {};
+        return;
+    }
 
     let cls, label, notes;
     if (ecv < 30) { cls = 'normal'; label = 'Normal'; notes = 'ECV &lt;30% — normal extracellular matrix'; }

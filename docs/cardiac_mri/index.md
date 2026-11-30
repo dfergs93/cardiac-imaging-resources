@@ -4,6 +4,15 @@ title: Cardiac MRI — Overview & Sequences
 
 # Cardiac MRI — Overview & Sequences
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against SCMR's 2025 reference values, the SCMR/EACVI mapping recommendations, SCMR's 2020 protocols and the AHA statement on thalassaemia found errors in the normal values that could change management:
+
+    - **LV and RV normal values:** the tables don't match SCMR's 2025 reference values, which are measured on short-axis stacks and given by sex and age. They call a normal male LVEF of 53–56% reduced and a normal male LVEDVi of 97–104 mL/m² dilated, and a male LV mass index of 85–88 g/m² normal, though it is above the upper limit. On the right they call a normal male RVEF of 44–51% reduced and an RVEDVi of 109–116 mL/m² dilated. Use the SCMR 2025 tables.
+    - **T1 and T2 mapping:** native T1, post-contrast T1 and T2 depend on field strength, vendor and sequence, so use your scanner's own reference range. The ranges on this page, including the T2 row of the sequences table, are not local values. A normal 1.5 T native T1 of 1051–1102 ms reads as high here, a normal 3 T value on some scanners reads as low, and one T2 range for both field strengths lets a raised 3 T T2 read as normal, which could miss oedema in myocarditis.
+    - **T2\* for iron:** over 20 ms is the 1.5 T normal, and T2\* for iron is measured at 1.5 T. At 3 T a normal heart can measure under 20 ms and read as iron-loaded.
+
+    Sources: [SCMR reference values 2025](https://doi.org/10.1016/j.jocmr.2025.101853), [SCMR/EACVI mapping recommendations 2017](https://doi.org/10.1186/s12968-017-0389-8), [SCMR protocols 2020](https://doi.org/10.1186/s12968-020-00607-1) and [AHA 2013](https://doi.org/10.1161/CIR.0b013e31829b2be6).
+
 Overview of commonly used cardiac MRI sequences, their key purposes, and acquisition parameters.
 
 ---
@@ -30,6 +39,8 @@ Overview of commonly used cardiac MRI sequences, their key purposes, and acquisi
 ---
 
 ## Normal Reference Values
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 ### LV (Biplane Simpson or 3D)
 

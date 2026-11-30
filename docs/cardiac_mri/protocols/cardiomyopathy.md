@@ -4,11 +4,23 @@ title: Cardiomyopathy Protocol
 
 # Cardiomyopathy Protocol
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against SCMR's 2020 protocols and post-processing recommendations, the ESC 2023 cardiomyopathy guideline, the AHA 2024 statement on cardiac sarcoidosis and the 2021 multisociety amyloidosis imaging consensus found errors that could change management:
+
+    - **LGE timing:** acquire LGE at least 10 minutes after the injection (a little sooner is acceptable at low doses). The sequence table goes straight from the injection to the TI scout.
+    - **Septal mid-wall LGE:** LBBB is not a cause. The pattern is seen in DCM, where it marks arrhythmia risk, and in myocarditis, and also in cardiac sarcoidosis and lamin A/C cardiomyopathy, which need their own work-up.
+    - **"Never endocardial-dominant":** wrong. Non-ischaemic LGE usually spares the subendocardium, but global or non-coronary subendocardial LGE is non-ischaemic: amyloidosis, endomyocardial fibrosis, and sometimes sarcoidosis or severe myocarditis.
+    - **ECV bands:** this table is not the local bands, and it calls the published normal mean (about 26%) borderline. Use the bands on the [ECV calculator page](../../calculators/ecv.md), which are local practice.
+
+    Sources: [SCMR protocols 2020](https://doi.org/10.1186/s12968-020-00607-1), [SCMR post-processing 2020](https://doi.org/10.1186/s12968-020-00610-6), [ESC 2023](https://doi.org/10.1093/eurheartj/ehad194), [AHA 2024](https://doi.org/10.1161/CIR.0000000000001240) and [the 2021 amyloidosis consensus](https://doi.org/10.1161/HCI.0000000000000029).
+
 **Indications:** Ischemic and non-ischemic cardiomyopathy characterization (HCM, DCM, myocarditis, infiltrative), ECV calculation.
 
 ---
 
 ## Sequence Order
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 | # | Sequence | View | Notes |
 |---|----------|------|-------|
@@ -54,6 +66,8 @@ title: Cardiomyopathy Protocol
 
 ## LGE Patterns and Diagnosis
 
+!!! danger "Out of date: see the notice at the top of this page"
+
 | Pattern | Distribution | Likely Diagnosis |
 |---------|-------------|-----------------|
 | Subendocardial / transmural | Coronary territory | Ischemic scar |
@@ -71,6 +85,8 @@ title: Cardiomyopathy Protocol
 ---
 
 ## ECV Calculation
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 **Formula:** \(ECV = (1 - Hct) \times \frac{\Delta R1_{myo}}{\Delta R1_{blood}}\)
 

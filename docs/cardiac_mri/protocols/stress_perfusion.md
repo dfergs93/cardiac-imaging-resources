@@ -4,6 +4,21 @@ title: Stress Perfusion Protocol
 
 # Stress Perfusion Protocol
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against SCMR's 2020 protocols and post-processing recommendations, the adenosine and regadenoson prescribing information and the ACC/AHA 2023 chronic coronary disease guideline found errors that could change management. Where the label and SCMR differ, the label governs safety and SCMR's difference is given.
+
+    - **Adenosine:** in CMR, 140 µg/kg/min for 2–4 minutes, with the contrast in the last minute. If after 2–3 minutes the heart rate has not risen by 10 bpm and/or the systolic pressure has not fallen by more than 10 mmHg, consider 210 µg/kg/min. The 4–6 minutes on this page is the label's SPECT regimen.
+    - **Regadenoson:** a single bolus, with the contrast about 45–60 seconds after it, not 2–4 minutes.
+    - **Asthma:** adenosine is contraindicated in any known or suspected bronchospastic disease such as asthma, not only severe or active asthma. For regadenoson the label gives a warning, not a contraindication: have a bronchodilator at hand. SCMR treats active bronchospastic disease with regular inhaler use as a contraindication to both.
+    - **Dipyridamole:** withhold it for at least 2 days before regadenoson and for five half-lives before adenosine (labels). SCMR gives 12–24 hours.
+    - **Caffeine:** no caffeine (coffee, tea, other caffeinated drinks, chocolate, caffeine-containing medicines) and no theophylline or aminophylline for at least 12 hours before the scan (regadenoson label; SCMR 12–24 hours). "Hold coffee day of scan" allows coffee the evening before a morning scan.
+    - **Missing contraindications:** sinus node dysfunction or symptomatic bradycardia without a working pacemaker, sinus bradycardia under 40 bpm, blood pressure over 220/120 mmHg, known hypersensitivity, and acute myocardial ischaemia or unstable angina. Ask about seizures.
+    - **Dark rim artefact:** "limited to 1 slice and no corresponding LGE" can call real ischaemia an artefact, since ischaemia has no LGE and can be on one slice. The artefact is about one pixel wide, appears as the contrast reaches the blood pool, fades before peak myocardial enhancement, is darker than pre-contrast myocardium and lies along the phase-encoding direction; or it is seen at both stress and rest with no LGE.
+    - **Stress defect without LGE:** report it as inducible ischaemia, with its extent (segments, transmurality). It does not make the patient a candidate for revascularization: under ACC/AHA 2023 that decision rests on angina despite medical therapy or high-risk anatomy (left main, or multivessel disease with an LVEF of 35% or less). Stunned or hibernating myocardium needs resting dysfunction on cine.
+    - **Stress defect with LGE:** the chance of functional recovery falls as LGE transmurality rises. No source read supports "revascularization unlikely to help". Report a defect that extends beyond the scar.
+
+    Sources: [SCMR protocols 2020](https://doi.org/10.1186/s12968-020-00607-1), [SCMR post-processing 2020](https://doi.org/10.1186/s12968-020-00610-6), the [adenosine](https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/020059s017s018lbl.pdf) and [regadenoson](https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/022161s015lbl.pdf) prescribing information, and [ACC/AHA 2023](https://doi.org/10.1161/CIR.0000000000001168).
+
 **Indications:** Known or suspected CAD, ischemia evaluation (alternative to nuclear), pre/post revascularization assessment.
 
 **Stress agents:** Adenosine (140 mcg/kg/min × 4–6 min), Regadenoson (0.4 mg bolus), Dobutamine (10–40 mcg/kg/min — for bSSFP cine stress wall motion if vasodilator contraindicated)
@@ -11,6 +26,8 @@ title: Stress Perfusion Protocol
 ---
 
 ## Contraindications to Vasodilator Stress
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 !!! warning "Contraindications"
     - Active bronchospasm / severe asthma
@@ -22,6 +39,8 @@ title: Stress Perfusion Protocol
 ---
 
 ## Sequence Order
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 | # | Sequence | View | Notes |
 |---|----------|------|-------|
@@ -45,6 +64,8 @@ title: Stress Perfusion Protocol
 
 ### Normal vs. Abnormal
 
+!!! danger "Out of date: see the notice at the top of this page"
+
 - **Normal:** Uniform signal uptake in myocardium following gadolinium bolus. LV myocardium brightens uniformly from endo to epi.
 - **Perfusion defect:** Subendocardial or transmural dark region on first-pass images, corresponding to territory of stenosed vessel.
 - **Dark rim artifact:** Thin (1 pixel) subendocardial dark rim — common, especially at base. Not a true defect if limited to 1 slice and no corresponding LGE.
@@ -60,6 +81,8 @@ title: Stress Perfusion Protocol
 | Septal perforators | LAD proximal |
 
 ### Ischemia vs. Scar
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 | Finding | Interpretation |
 |---------|----------------|

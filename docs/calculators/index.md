@@ -22,7 +22,7 @@ Interactive tools for cardiac CT and MRI interpretation — runs locally in your
     <span class="calc-icon">🌊</span>
     <div>
       <h3>4D Flow Analysis</h3>
-      <p>Qp:Qs shunt fraction, regurgitant fractions, pulmonary flow split, and BSA-indexed cardiac outputs. Standard, Fontan, and quick modes.</p>
+      <p>Switched off after a check found errors that could change management (notice, 30 November 2026).</p>
     </div>
   </a>
 

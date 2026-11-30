@@ -4,6 +4,17 @@ title: Congenital / 4D Flow Protocol
 
 # Congenital / 4D Flow Protocol
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against SCMR's 2024 reporting guideline for congenital heart disease, the SCMR congenital protocols (2013), the 4D flow consensus (2023) and Alsaied 2018 found errors that could change management:
+
+    - **Qp:Qs:** PA over aortic flow gives Qp:Qs for an ASD or PAPVC, and the branch PAs for a VSD. In a PDA the ascending aorta carries Qp and the main PA carries Qs, so PA over aorta inverts the ratio and a left-to-right duct reads as right-to-left: take Qp from the ascending aorta (or the branch PAs beyond the duct) and Qs from SVC + IVC (or SVC + descending aorta). Combined shunts need total pulmonary venous flow over SVC + IVC. Check the main PA against LPA + RPA.
+    - **Stenosis gradients:** a Bernoulli gradient from the PC peak velocity usually underestimates and is not reported routinely. Give it, if at all, as a minimum beside echo or catheter data.
+    - **Branch PA split:** it is RPA:LPA of about 55:45 (the right lung takes more), not LPA:RPA. A difference over 20% between the branches (beyond 60:40) defines maldistribution in Fontan patients; no source gives a split threshold for biventricular hearts. Compression and lung disease cause it as well as branch stenosis.
+    - **Fontan collaterals:** aortopulmonary collateral flow is pulmonary venous return − (RPA + LPA), or ascending aorta − (SVC + IVC). "Qp − Fontan flow" is about zero, since caval return is what fills the PAs. No source gives the 20% threshold: report collateral flow in L/min, as a percentage of systemic flow (SVC + IVC) and as a percentage of pulmonary venous return.
+    - The 4D flow calculator has been switched off: see its page.
+
+    Sources: [SCMR 2024](https://doi.org/10.1016/j.jocmr.2024.101062), [SCMR 2013](https://doi.org/10.1186/1532-429X-15-51), [4D flow consensus 2023](https://doi.org/10.1186/s12968-023-00942-z) and [Alsaied 2018](https://doi.org/10.1186/s12968-018-0505-4).
+
 **Indications:** Congenital heart disease (ASD, VSD, TOF, TGA, Fontan, coarctation), shunt quantification, valvular flow (AR/PR from CMR), vessel stenosis assessment.
 
 See the [**Congenital Heart Disease**](../../congenital/index.md) section for more information.
@@ -40,6 +51,8 @@ See the [**Congenital Heart Disease**](../../congenital/index.md) section for mo
 
 ## Qp:Qs Calculation
 
+!!! danger "Out of date: see the notice at the top of this page"
+
 Standard: \(\frac{Qp}{Qs} = \frac{\text{PA net flow}}{\text{Ao net flow}}\)
 
 If LPA + RPA measured: use sum as Qp.
@@ -49,6 +62,8 @@ Use the **[4D Flow Calculator](../../calculators/index.md)** on the Calculators 
 ---
 
 ## Key Reporting Elements
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 - **Situs and connections:** Situs (solitus/inversus/ambiguous), visceroatrial concordance, AV and ventriculoarterial concordance
 - **Shunts:** Qp:Qs, shunt direction, size of defect on cine
