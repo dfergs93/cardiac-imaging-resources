@@ -66,4 +66,4 @@ Extracellular volume fraction from T1 mapping — requires pre- and post-contras
     - **Blood pool T1** measured from a ROI in the LV cavity (avoid trabeculae)
     - Gadolinium should fully equilibrate before post-Gd MOLLI — ideally **≥10 min** post-injection
     - Hematocrit from **same-day** labs; point-of-care Hct is acceptable
-    - At **1.5T**: native T1 ~950–1050 ms (myo), ~1600–1750 ms (blood); at **3T**: ~1150–1300 ms (myo), ~1800–2000 ms (blood)
+    - Native T1 depends on field strength, vendor and sequence: use your scanner's local reference range

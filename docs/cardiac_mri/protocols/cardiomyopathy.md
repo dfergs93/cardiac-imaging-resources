@@ -8,7 +8,7 @@ title: Cardiomyopathy Protocol
     A check against SCMR's 2020 protocols and post-processing recommendations, the ESC 2023 cardiomyopathy guideline, the AHA 2024 statement on cardiac sarcoidosis and the 2021 multisociety amyloidosis imaging consensus found errors that could change management:
 
     - **LGE timing:** acquire LGE at least 10 minutes after the injection (a little sooner is acceptable at low doses). The sequence table goes straight from the injection to the TI scout.
-    - **Septal mid-wall LGE:** LBBB is not a cause. The pattern is seen in DCM, where it marks arrhythmia risk, and in myocarditis, and also in cardiac sarcoidosis and lamin A/C cardiomyopathy, which need their own work-up.
+    - **Septal mid-wall LGE:** no source read lists LBBB for this pattern. It is seen in DCM, where it marks arrhythmia risk, and in myocarditis, and also in cardiac sarcoidosis and lamin A/C cardiomyopathy, which need their own work-up.
     - **"Never endocardial-dominant":** wrong. Non-ischaemic LGE usually spares the subendocardium, but global or non-coronary subendocardial LGE is non-ischaemic: amyloidosis, endomyocardial fibrosis, and sometimes sarcoidosis or severe myocarditis.
     - **ECV bands:** this table is not the local bands, and it calls the published normal mean (about 26%) borderline. Use the bands on the [ECV calculator page](../../calculators/ecv.md), which are local practice.
 
