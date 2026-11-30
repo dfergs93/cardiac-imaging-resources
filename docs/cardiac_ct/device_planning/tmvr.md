@@ -4,8 +4,15 @@ title: TMVR Planning CT
 
 # TMVR Planning CT
 
-!!! warning "Not yet checked: confirm before using it for patient management (notice, 27 November 2026)"
-    Most of this page has not yet been checked against its sources: annulus sizing, the neo-LVOT threshold and simulation method, the adjacent-structure, transseptal and projection planning numbers, and the reconstruction interval. The documents they come from could not be read for the 27 November 2026 check. The gating and cardiac-cycle coverage and the circumflex artery row were checked and are correct.
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 29 November 2026)"
+    A check against the ESCR/NASCI 2026 recommendations on CT and MRI for TMVR, and the papers this page cites, found errors that could change management:
+
+    - **Annulus sizing:** segment the D-shaped annulus (the posterior annulus closed by the trigone-to-trigone distance) in diastole, when the annulus is largest, and report the phase as a percentage of the R–R interval; not the full saddle-shaped ring in end-systole. Mid- or end-systole is the landmark for the virtual valve.
+    - **Neo-LVOT:** a predicted area below 2 cm² marks a risk of significant obstruction and below 1.7 cm² predicts it, but the cut-off depends on the device (below 1.5 cm² for Tendyne, below 1.3 cm² for Intrepid) and is less predictive in valve-in-valve. Review several systolic phases. Below the cut-off, measure the skirt neo-LVOT: if it is adequate, LAMPOON may be an option; if it is also small, septal reduction.
+
+    The gating, cardiac-cycle coverage, reconstruction interval, circumflex artery row and fluoroscopic projection planning were checked and are correct.
+
+    Source: [Palmisano et al., Eur Radiol 2026](https://doi.org/10.1007/s00330-026-12955-0).
 
 CT is central to TMVR candidate selection and procedure planning, with **neo-LVOT area** serving as the gatekeeper measurement for procedural feasibility. For scan protocols, see the **[Protocol Manager](https://dfergs93.github.io/radiology-protocols/ct/cardiac)**.
 
@@ -15,6 +22,8 @@ CT is central to TMVR candidate selection and procedure planning, with **neo-LVO
 ---
 
 ## Mitral Annulus Sizing
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 The mitral annulus is **saddle-shaped and D-shaped** — measure in **end-systole** when the annulus is smallest and most reproducible.
 
@@ -35,6 +44,8 @@ The mitral annulus is **saddle-shaped and D-shaped** — measure in **end-systol
 
 !!! warning "Critical Threshold: ≤1.7 cm² = High Risk"
     **Neo-LVOT area** is the single most important CT-derived parameter for TMVR feasibility. A predicted neo-LVOT area ≤1.7 cm² (170 mm²) carries high risk for dynamic LVOT obstruction and hemodynamic compromise.
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 **Simulation method:**
 

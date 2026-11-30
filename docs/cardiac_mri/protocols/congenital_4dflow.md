@@ -6,7 +6,7 @@ title: Congenital / 4D Flow Protocol
 
 **Indications:** Congenital heart disease (ASD, VSD, TOF, TGA, Fontan, coarctation), shunt quantification, valvular flow (AR/PR from CMR), vessel stenosis assessment.
 
-See the [**Congenital Heart Disease**](../congenital/index.md) section for more information.
+See the [**Congenital Heart Disease**](../../congenital/index.md) section for more information.
 
 ---
 

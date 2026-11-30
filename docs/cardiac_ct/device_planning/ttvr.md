@@ -4,10 +4,10 @@ title: TTVR Planning CT
 
 # TTVR Planning CT
 
-!!! warning "Not confirmed: check before using it for patient management (notice, 27 November 2026)"
-    **Tricuspid annulus sizing:** this page gives the end-systolic perimeter as the sizing rule, and a check could not confirm it. The 2025 TTVR expert consensus (Hausleiter et al.) measures the annulus in systole and diastole, and the sizing phase and measure depend on the device; the page's main CT reference has not yet been read. Until it has, measure both phases and follow the device's requirements.
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 29 November 2026)"
+    **Tricuspid annulus sizing:** this page gives the end-systolic perimeter as the sizing rule. Its main CT reference (Hell et al. 2021) measures the annulus in both end-systole and mid-diastole and says sizing depends on the particular valve, and the 2025 TTVR expert consensus (Hausleiter et al.) also measures both phases. Measure both phases and follow the device's requirements.
 
-    Source: [Hausleiter et al., JACC 2025](https://doi.org/10.1016/j.jacc.2024.10.071).
+    Sources: [Hell et al., Eur Heart J Cardiovasc Imaging 2021](https://doi.org/10.1093/ehjci/jeaa308), [Hausleiter et al., JACC 2025](https://doi.org/10.1016/j.jacc.2024.10.071).
 
 CT planning for transcatheter tricuspid valve interventions is the **least standardized** of the three transcatheter valve domains. The tricuspid annulus is larger, more dynamic, more non-planar, and more anatomically variable than the mitral annulus, and **right-heart contrast opacification** presents unique protocol challenges. For scan protocols, see the **[Protocol Manager](https://dfergs93.github.io/radiology-protocols/ct/cardiac)**.
 
@@ -18,7 +18,7 @@ CT planning for transcatheter tricuspid valve interventions is the **least stand
 
 ## Tricuspid Annulus Sizing
 
-!!! warning "Not confirmed: see the notice at the top of this page"
+!!! danger "Out of date: see the notice at the top of this page"
 
 
 The tricuspid annulus is **non-planar and highly dynamic** — dimensions vary substantially across the cardiac cycle. Measure in **end-systole** for sizing.
