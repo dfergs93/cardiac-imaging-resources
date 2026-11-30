@@ -4,6 +4,13 @@ title: Coarctation of the Aorta
 
 # Coarctation of the Aorta (CoA)
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against the 2025 ACC/AHA adult congenital heart disease guideline found errors that could change management:
+
+    - **Grading:** don't grade coarctation by a phase-contrast Bernoulli gradient or by the 2 m/s bands (2 m/s is about 16 mm Hg, below every significance line). The guideline's signs of significance are an arm-to-leg systolic difference > 20 mm Hg, an echo Doppler mean gradient > 20 mm Hg, a catheter peak-to-peak gradient > 20 mm Hg, an aortic isthmus ratio < 0.5–0.7 on MRA or CTA, collateral arteries, and a diastolic tail in the descending aorta. On CMR, report the narrowest diameter against the descending aorta at the diaphragm, collateral flow and the diastolic tail; extensive collaterals make any gradient underestimate the narrowing.
+
+    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006).
+
 ## Anatomy
 
 **Location:** Narrowing of descending thoracic aorta, typically at the isthmus (just distal to left subclavian artery takeoff).
@@ -15,12 +22,16 @@ title: Coarctation of the Aorta
 
 ## Hemodynamics
 
+!!! danger "Out of date: see the notice at the top of this page"
+
 - **Native anatomy:** Narrowing causes proximal hypertension and reduced distal flow
 - **Collateral development:** Intercostal, internal mammary vessels enlarge to decompress proximal aorta (can be prominent on imaging)
 - **Gradient:** By PC velocity and Bernoulli equation
   - Note: PC likely underestimates true gradient if significant collateral decompression is present
 
 ## CMR Imaging
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 **Morphology:**
 - Axial dark blood imaging to visualize narrowing

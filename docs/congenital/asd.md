@@ -4,6 +4,14 @@ title: Atrial Septal Defect
 
 # Atrial Septal Defect (ASD)
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against the 2025 ACC/AHA adult congenital heart disease guideline and the ASE/SCAI 2015 ASD guideline found errors that could change management:
+
+    - **Closure:** there is no "monitoring" band at Qp:Qs 1.5–2.0, and 2.0 is not the closure line. With Qp:Qs ≥ 1.5 and RV dilation, closure is recommended when PVR is ≤ 2 WU and there is no significant LV disease (class 1), and is reasonable at PVR > 2 to < 5 WU (2a). At PVR 5–8 WU it may be considered if PAH therapy brings PVR below 5 WU (2b); with Eisenmenger physiology it must not be done. RV dilation is a condition for closure, not only something closure prevents.
+    - **After device closure:** follow up with transthoracic echo (before discharge, at 1, 6 and 12 months, then every 1–2 years). CT or CMR is for a specific question, such as suspected device erosion.
+
+    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006) and [ASE/SCAI 2015](https://doi.org/10.1016/j.echo.2015.05.015).
+
 ## Classification
 
 | Type | Prevalence | Key Features |
@@ -14,6 +22,8 @@ title: Atrial Septal Defect
 | **Coronary sinus** | 5% | Rare; drain to coronary sinus |
 
 ## Hemodynamic Significance
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 **Shunt magnitude from 4D Flow:**
 - **Qp:Qs <1.5:** Small defect, typically asymptomatic; closure not routinely indicated
@@ -41,5 +51,7 @@ title: Atrial Septal Defect
 **Surgical closure:** If anatomy unsuitable for device (rims too short, multiple defects, or PV anomaly requiring surgical correction)
 
 ## Long-term Follow-up
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 Post-closure assessment by echocardiography or cardiac CT to ensure device position and assess for residual shunting.

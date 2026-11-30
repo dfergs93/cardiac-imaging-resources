@@ -4,6 +4,16 @@ title: Ebstein Anomaly
 
 # Ebstein Anomaly
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against the 2025 ACC/AHA adult congenital heart disease guideline found errors that could change management:
+
+    - **Surgery** is recommended for at least moderate TR with heart failure, worsening exercise capacity or progressive RV systolic dysfunction (class 1), and is reasonable without symptoms for at least moderate TR with progressive RV enlargement, desaturation from a right-to-left atrial shunt, recurrent arrhythmias or paradoxical embolism (2a). The page's list leaves out TR and symptoms.
+    - **No saturation or EF cut-off:** the guideline sets neither SaO₂ < 90% nor RVEF < 35%. Waiting for severe RV dysfunction delays surgery the guideline advises earlier.
+    - **Paradoxical embolism:** a documented embolism, not the "risk" from a large defect, is the trigger: surgery with at least moderate TR (2a), or isolated ASD or PFO closure after haemodynamic assessment (2b).
+    - **Arrhythmias:** recurrent arrhythmias, or arrhythmias refractory to drugs and catheter ablation, not only "refractory to medical management".
+
+    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006).
+
 ## Anatomy
 
 **Hallmark:** Apical displacement of the septal and posterior leaflets of the tricuspid valve from normal insertion at the annulus.
@@ -57,6 +67,8 @@ title: Ebstein Anomaly
 ## Clinical Considerations
 
 ### Indications for Surgery
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 - **Symptomatic cyanosis:** SaO₂ <90%
 - **Severe RV dysfunction:** RV EF <35% or significant dilation

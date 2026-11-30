@@ -4,6 +4,17 @@ title: Congenitally Corrected TGA (ccTGA)
 
 # Congenitally Corrected Transposition of the Great Arteries (ccTGA)
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against the 2025 ACC/AHA adult congenital heart disease guideline and the 2020 ESC guideline found errors that could change management:
+
+    - **The systemic AV valve is the tricuspid valve,** not the mitral: quantify systemic tricuspid regurgitation as systemic RV stroke volume minus aortic forward flow. The outflow obstruction that matters is LV outflow (subpulmonary) obstruction, not "subaortic stenosis"; grade it by echo Doppler, with any phase-contrast gradient only a minimum.
+    - **No septostomy:** the circulation is in series, so there is no mixing problem; cyanosis comes from a VSD with pulmonary outflow obstruction. A large VSD is not "uncomplicated".
+    - **Failing systemic RV:** surgical tricuspid valve replacement is recommended for severe systemic TR with symptoms while RV function is normal or mildly impaired (class 1), and is reasonable without symptoms (2a). Heart failure medication may be reasonable (2b). The double switch is rarely an option in adults.
+    - **Endocarditis prophylaxis** is for high-risk patients only: a prosthetic valve or valve repair with a prosthetic ring, previous endocarditis, cyanotic heart disease, or repair with prosthetic material in the last 6 months, or for life if a residual shunt or regurgitation remains. A VSD or abnormal valve alone does not qualify.
+    - **Anatomy and references:** much of the anatomy below is also wrong, including the aorta's position, the coronary sinuses and how often pulmonary stenosis, dextrocardia and heterotaxy occur. One reference did not exist and has been removed; the other two are corrected.
+
+    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006) and [ESC 2020](https://doi.org/10.1093/eurheartj/ehaa554).
+
 ## Overview
 
 Congenitally corrected transposition (also called L-transposition or L-TGA) is characterized by **discordant atrioventricular and discordant ventriculoarterial connections**. Despite the abnormal morphology, the physiology is "corrected" at rest because systemic venous return ultimately reaches the lungs, and pulmonary venous return reaches the systemic circulation—however, the **systemic right ventricle** is at increased risk for ventricular dysfunction over time.
@@ -118,6 +129,8 @@ Congenitally corrected transposition (also called L-transposition or L-TGA) is c
 
 ### Flow Imaging
 
+!!! danger "Out of date: see the notice at the top of this page"
+
 - **4D flow or 2D PC** through great arteries to assess:
   - Systemic-to-pulmonary shunt (if VSD present)
   - Systemic AV valve (mitral) regurgitation fraction
@@ -182,6 +195,8 @@ Congenitally corrected transposition (also called L-transposition or L-TGA) is c
 
 ### Management Considerations
 
+!!! danger "Out of date: see the notice at the top of this page"
+
 1. **Asymptomatic uncomplicated ccTGA with large VSD**:
    - May not require early intervention
    - Serial follow-up for RV size and function
@@ -212,6 +227,5 @@ Congenitally corrected transposition (also called L-transposition or L-TGA) is c
 
 ## References & Further Reading
 
-- Anderson RH, Baker EJ, Macartney FJ, et al. *Paediatric cardiology*. 3rd ed. Churchill Livingstone; 2010.
-- Fathallah A, Felfli M, Albabtain A. Congenitally corrected transposition of the great arteries: a review of imaging findings and management strategies. *Insights Imaging*. 2020;11(1):122.
-- Presbitero P, Saracino A, Somerville J. Congenitally corrected transposition of the great arteries. Am J Cardiol. 1995;76(3):153–157.
+- Anderson RH, Baker EJ, Penny DJ, Redington AN, Rigby ML, Wernovsky G, eds. *Paediatric Cardiology*. 3rd ed. Churchill Livingstone Elsevier; 2010.
+- Presbitero P, Somerville J, Rabajoli F, Stone S, Conte MR. Corrected transposition of the great arteries without associated defects in adult patients: clinical profile and follow up. *Br Heart J*. 1995;74(1):57–59.

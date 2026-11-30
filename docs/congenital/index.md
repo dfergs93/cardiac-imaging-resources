@@ -6,21 +6,18 @@ hide:
 
 # Congenital Heart Disease
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against SCMR's 2024 congenital reporting guideline, the SCMR congenital protocols (2013) and the 2025 ACC/AHA adult congenital heart disease guideline found errors that could change management:
+
+    - **Lesion tabs switched off:** the template's ten lesion tabs put wrong findings into copied reports, for example RV dilation for every ASD, biventricular enlargement for every VSD, both ventricles normal in transposition, with nothing for an atrial switch, impossible anatomy for congenitally corrected TGA, VSD closure at Qp:Qs > 2.0 (the guideline's line is ≥ 1.5 with LV dilatation and PVR ≤ 2 WU) and a Fontan collateral flow "normal < 20%" that no source gives. A notice does not travel with copied text, so the tabs are switched off until the page is rebuilt; the Normal template and Copy remain.
+
+    Sources: [SCMR 2024](https://doi.org/10.1016/j.jocmr.2024.101062), [SCMR 2013](https://doi.org/10.1186/1532-429X-15-51) and [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006).
+
 CMR reporting template and reference for imaging pearls in common CHD entities.
 
 <div class="chd-tabs-container">
     <div class="chd-tabs">
         <button class="chd-tab-btn active" data-tab="normal" data-lesion="normal">Normal</button>
-        <button class="chd-tab-btn" data-tab="tof" data-lesion="tof">TOF</button>
-        <button class="chd-tab-btn" data-tab="tga" data-lesion="tga">TGA</button>
-        <button class="chd-tab-btn" data-tab="cctga" data-lesion="cctga">ccTGA</button>
-        <button class="chd-tab-btn" data-tab="dorv" data-lesion="dorv">DORV</button>
-        <button class="chd-tab-btn" data-tab="asd" data-lesion="asd">ASD</button>
-        <button class="chd-tab-btn" data-tab="vsd" data-lesion="vsd">VSD</button>
-        <button class="chd-tab-btn" data-tab="fontan" data-lesion="fontan">Fontan</button>
-        <button class="chd-tab-btn" data-tab="coa" data-lesion="coa">CoA</button>
-        <button class="chd-tab-btn" data-tab="ebstein" data-lesion="ebstein">Ebstein</button>
-        <button class="chd-tab-btn" data-tab="avsd" data-lesion="avsd">AVSD</button>
     </div>
     <!-- Template Section -->
     <div class="template-container">
@@ -57,7 +54,7 @@ CMR reporting template and reference for imaging pearls in common CHD entities.
 </div>
 
 !!! info "Using the Template"
-    Click on any lesion tab below to automatically update the template with lesion-specific findings. The template will highlight key anatomic features for each CHD entity. Click the **Copy Template** button to copy the formatted text to your clipboard.
+    The template shows a normal segmental analysis. Click **Copy Template** to copy it, then edit every line to match the study.
 
 ---
 

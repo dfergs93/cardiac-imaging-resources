@@ -4,6 +4,13 @@ title: AV Septal Defect
 
 # Atrioventricular Septal Defect (AVSD)
 
+!!! danger "Parts of this page are wrong: do not use them for patient management (notice, 30 November 2026)"
+    A check against the 2025 ACC/AHA adult congenital heart disease guideline found an error that could change management:
+
+    - **Repair:** close an unrepaired AVSD or a residual shunt at Qp:Qs ≥ 1.5 (not > 1.5) and/or significant or progressive atrial or ventricular dilatation when PVR is ≤ 2 WU (class 1), and reasonably at PVR > 2 to < 5 WU (2a); never with Eisenmenger physiology or PVR > 10 WU. "Virtually all complete AVSD" does not hold for adults: an unrepaired complete AVSD in an adult usually has Eisenmenger physiology.
+
+    Sources: [ACC/AHA 2025](https://doi.org/10.1016/j.jacc.2025.09.006).
+
 ## Anatomy
 
 **Hallmark:** Deficiency of the atrioventricular septum resulting in:
@@ -70,6 +77,8 @@ title: AV Septal Defect
 ## Surgical Repair
 
 ### Indications
+
+!!! danger "Out of date: see the notice at the top of this page"
 
 - **Significant shunting:** Qp:Qs >1.5 in partial AVSD, virtually all complete AVSD
 - **Symptomatic patients:** Poor growth, recurrent infections

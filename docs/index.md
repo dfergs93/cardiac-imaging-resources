@@ -41,7 +41,7 @@ title: Cardiac Imaging Resources
   <a href="calculators/" class="calc-landing-card">
     <div>
       <h3>Calculators</h3>
-      <p>ECV, 4D flow shunt/regurgitation, and Simplified Bernoulli</p>
+      <p>ECV and Simplified Bernoulli</p>
     </div>
   </a>
 </div>
