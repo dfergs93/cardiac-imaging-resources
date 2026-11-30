@@ -58,7 +58,7 @@ Extracellular volume fraction from T1 mapping — requires pre- and post-contras
 |---------|----------------|-----------------|
 | <30 | **Normal** | Normal extracellular matrix |
 | 30–32 | **Borderline** | Correlate with clinical context |
-| 32–40 | **Elevated** | Diffuse fibrosis / edema |
+| >32–40 | **Elevated** | Diffuse fibrosis / edema |
 | >40 | **Markedly Elevated** | Consider amyloid or severe fibrosis |
 
 !!! tip "Measurement Tips"

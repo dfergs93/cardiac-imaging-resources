@@ -179,7 +179,7 @@ function calcECV() {
     const dR1Myo = (1 / t1PostMyo) - (1 / t1PreMyo);
     const dR1Blood = (1 / t1PostBlood) - (1 / t1PreBlood);
     const lambda = dR1Myo / dR1Blood;
-    const ecv = (1 - hct / 100) * lambda * 100;
+    let ecv = (1 - hct / 100) * lambda * 100;
     // An ECV over 100% is impossible: a typo, or a T1 typed in seconds.
     if (ecv > 100) {
         result.innerHTML = '<p class="calc-error">⚠ Check the T1 values: this gives an ECV over 100%.</p>';
@@ -187,6 +187,8 @@ function calcECV() {
         return;
     }
 
+    // The band follows the number shown, so a "30.0%" is never Normal (audit, 30 November 2026).
+    ecv = Math.round(ecv * 10) / 10;
     let cls, label, notes;
     if (ecv < 30) { cls = 'normal'; label = 'Normal'; notes = 'ECV &lt;30% — normal extracellular matrix'; }
     else if (ecv <= 32) { cls = 'borderline'; label = 'Borderline'; notes = 'ECV 30–32% — borderline; correlate with clinical context'; }
