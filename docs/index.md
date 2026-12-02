@@ -26,7 +26,7 @@ title: Cardiac Imaging Resources
       <p>Sequences, protocol guides, troubleshooting, and reporting</p>
     </div>
   </a>
-  <a href="valves/" class="calc-landing-card">
+  <a href="https://dfergs93.github.io/cardiac/valve-grading/" class="calc-landing-card">
     <div>
       <h3>Valves</h3>
       <p>Grading tables for stenosis/regurgitation; TAVR/TMVR/LAAO planning</p>

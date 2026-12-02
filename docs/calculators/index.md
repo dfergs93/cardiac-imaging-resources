@@ -26,7 +26,7 @@ Interactive tools for cardiac CT and MRI interpretation — runs locally in your
     </div>
   </a>
 
-  <a class="calc-landing-card" href="bernoulli/">
+  <a class="calc-landing-card" href="https://dfergs93.github.io/cardiac/valve-grading/#calculator">
     <span class="calc-icon">💨</span>
     <div>
       <h3>Simplified Bernoulli</h3>

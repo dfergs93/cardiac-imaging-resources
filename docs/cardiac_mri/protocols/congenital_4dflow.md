@@ -42,7 +42,7 @@ See the [**Congenital Heart Disease**](../../congenital/index.md) section for mo
 
 ## Phase Contrast (2D PC) — Practical Tips
 
-- **VENC:** Set 10–20% above expected peak velocity. Aliasing artifacts = increase VENC. Too high VENC = poor SNR. See [**Bernoulli Calculator**](../../calculators/bernoulli.md) for more information.
+- **VENC:** Set 10–20% above expected peak velocity. Aliasing artifacts = increase VENC. Too high VENC = poor SNR. See [**Bernoulli Calculator**](https://dfergs93.github.io/cardiac/valve-grading/#calculator) for more information.
   - Typical: Ao ~150–180 cm/s, PA ~100–130 cm/s, SVC ~60–80 cm/s
 - **Plane placement:** Perpendicular to vessel long axis; avoid turbulence zones (place 1–2 cm from valve)
 - **Background phase correction:** Apply in post-processing if available (e.g., use stationary tissue outside vessel)

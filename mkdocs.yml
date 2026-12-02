@@ -44,7 +44,7 @@ nav:
       - Congenital / 4D Flow: cardiac_mri/protocols/congenital_4dflow.md
       - Cardiac Masses: cardiac_mri/protocols/cardiac_masses.md
   - Valves:
-    - Grading Reference: valves/index.md
+    - Grading Reference: https://dfergs93.github.io/cardiac/valve-grading/
   - Congenital HD:
     - Overview & Segmental Analysis: congenital/index.md
     - Tetralogy of Fallot: congenital/tof.md
@@ -61,7 +61,7 @@ nav:
     - Overview: calculators/index.md
     - ECV: calculators/ecv.md
     - 4D Flow: calculators/flow.md
-    - Bernoulli: calculators/bernoulli.md
+    - Bernoulli: https://dfergs93.github.io/cardiac/valve-grading/#calculator
 
 plugins:
   - search
@@ -74,6 +74,8 @@ plugins:
         'cardiac_ct/device_planning/tmvr.md': 'https://dfergs93.github.io/cardiac/tmvr-ct/'
         'cardiac_ct/device_planning/ttvr.md': 'https://dfergs93.github.io/cardiac/ttvr-ct/'
         'cardiac_ct/device_planning/laao.md': 'https://dfergs93.github.io/cardiac/laao-ct/'
+        'valves/index.md': 'https://dfergs93.github.io/cardiac/valve-grading/'
+        'calculators/bernoulli.md': 'https://dfergs93.github.io/cardiac/valve-grading/#calculator'
 
 markdown_extensions:
   - admonition
