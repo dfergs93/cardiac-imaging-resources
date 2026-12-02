@@ -29,12 +29,12 @@ theme:
 nav:
   - Home: index.md
   - Cardiac CT:
-    - Protocols & Troubleshooting: cardiac_ct/index.md
+    - Protocols & Troubleshooting: https://dfergs93.github.io/cardiac/cardiac-ct-ccta/
     - Device Planning CT:
-      - TAVR: cardiac_ct/device_planning/tavr.md
-      - TMVR: cardiac_ct/device_planning/tmvr.md
-      - TTVR: cardiac_ct/device_planning/ttvr.md
-      - LAAO: cardiac_ct/device_planning/laao.md
+      - TAVR: https://dfergs93.github.io/cardiac/tavr-ct/
+      - TMVR: https://dfergs93.github.io/cardiac/tmvr-ct/
+      - TTVR: https://dfergs93.github.io/cardiac/ttvr-ct/
+      - LAAO: https://dfergs93.github.io/cardiac/laao-ct/
   - Cardiac MRI:
     - Overview & Sequences: cardiac_mri/index.md
     - Protocols:
@@ -66,6 +66,14 @@ nav:
 plugins:
   - search
   - awesome-pages
+  # Pages rebuilt on dfergs93.github.io (stage 3) redirect there.
+  - redirects:
+      redirect_maps:
+        'cardiac_ct/index.md': 'https://dfergs93.github.io/cardiac/cardiac-ct-ccta/'
+        'cardiac_ct/device_planning/tavr.md': 'https://dfergs93.github.io/cardiac/tavr-ct/'
+        'cardiac_ct/device_planning/tmvr.md': 'https://dfergs93.github.io/cardiac/tmvr-ct/'
+        'cardiac_ct/device_planning/ttvr.md': 'https://dfergs93.github.io/cardiac/ttvr-ct/'
+        'cardiac_ct/device_planning/laao.md': 'https://dfergs93.github.io/cardiac/laao-ct/'
 
 markdown_extensions:
   - admonition

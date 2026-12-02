@@ -1,3 +1,4 @@
 mkdocs>=1.5,<2.0
 mkdocs-material>=9.5
 mkdocs-awesome-pages-plugin>=2.9
+mkdocs-redirects>=1.2

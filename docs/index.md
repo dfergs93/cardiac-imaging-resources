@@ -14,7 +14,7 @@ title: Cardiac Imaging Resources
 ---
 
 <div class="calc-landing-grid">
-  <a href="cardiac_ct/" class="calc-landing-card">
+  <a href="https://dfergs93.github.io/cardiac/cardiac-ct-ccta/" class="calc-landing-card">
     <div>
       <h3>Cardiac CT</h3>
       <p>Reporting tips, key measurements, and links to scan protocols</p>
