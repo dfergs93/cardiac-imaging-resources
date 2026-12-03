@@ -36,13 +36,13 @@ nav:
       - TTVR: https://dfergs93.github.io/cardiac/ttvr-ct/
       - LAAO: https://dfergs93.github.io/cardiac/laao-ct/
   - Cardiac MRI:
-    - Overview & Sequences: cardiac_mri/index.md
+    - Overview & Sequences: https://dfergs93.github.io/cardiac/cardiac-mri-sequences/
     - Protocols:
-      - All Protocols: cardiac_mri/protocols/index.md
+      - All Protocols: https://dfergs93.github.io/cardiac/cardiac-mri-sequences/
       - Cardiomyopathy: cardiac_mri/protocols/cardiomyopathy.md
-      - Stress Perfusion: cardiac_mri/protocols/stress_perfusion.md
+      - Stress Perfusion: https://dfergs93.github.io/cardiac/cmr-stress-perfusion/
       - Congenital / 4D Flow: cardiac_mri/protocols/congenital_4dflow.md
-      - Cardiac Masses: cardiac_mri/protocols/cardiac_masses.md
+      - Cardiac Masses: https://dfergs93.github.io/cardiac/cmr-masses/
   - Valves:
     - Grading Reference: https://dfergs93.github.io/cardiac/valve-grading/
   - Congenital HD:
@@ -59,8 +59,8 @@ nav:
     - AVSD: congenital/avsd.md
   - Calculators:
     - Overview: calculators/index.md
-    - ECV: calculators/ecv.md
-    - 4D Flow: calculators/flow.md
+    - ECV: https://dfergs93.github.io/cardiac/ecv/
+    - Flow quantification: https://dfergs93.github.io/cardiac/flow-4d/
     - Bernoulli: https://dfergs93.github.io/cardiac/valve-grading/#calculator
 
 plugins:
@@ -76,6 +76,12 @@ plugins:
         'cardiac_ct/device_planning/laao.md': 'https://dfergs93.github.io/cardiac/laao-ct/'
         'valves/index.md': 'https://dfergs93.github.io/cardiac/valve-grading/'
         'calculators/bernoulli.md': 'https://dfergs93.github.io/cardiac/valve-grading/#calculator'
+        'cardiac_mri/index.md': 'https://dfergs93.github.io/cardiac/cardiac-mri-sequences/'
+        'cardiac_mri/protocols/index.md': 'https://dfergs93.github.io/cardiac/cardiac-mri-sequences/'
+        'cardiac_mri/protocols/stress_perfusion.md': 'https://dfergs93.github.io/cardiac/cmr-stress-perfusion/'
+        'cardiac_mri/protocols/cardiac_masses.md': 'https://dfergs93.github.io/cardiac/cmr-masses/'
+        'calculators/ecv.md': 'https://dfergs93.github.io/cardiac/ecv/'
+        'calculators/flow.md': 'https://dfergs93.github.io/cardiac/flow-4d/'
 
 markdown_extensions:
   - admonition

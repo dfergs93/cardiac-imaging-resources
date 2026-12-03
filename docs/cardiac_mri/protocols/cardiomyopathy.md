@@ -10,7 +10,7 @@ title: Cardiomyopathy Protocol
     - **LGE timing:** acquire LGE at least 10 minutes after the injection (a little sooner is acceptable at low doses). The sequence table goes straight from the injection to the TI scout.
     - **Septal mid-wall LGE:** no source read lists LBBB for this pattern. It is seen in DCM, where it marks arrhythmia risk, and in myocarditis, and also in cardiac sarcoidosis and lamin A/C cardiomyopathy, which need their own work-up.
     - **"Never endocardial-dominant":** wrong. Non-ischaemic LGE usually spares the subendocardium, but global or non-coronary subendocardial LGE is non-ischaemic: amyloidosis, endomyocardial fibrosis, and sometimes sarcoidosis or severe myocarditis.
-    - **ECV bands:** this table is not the local bands, and it calls the published normal mean (about 26%) borderline. Use the bands on the [ECV calculator page](../../calculators/ecv.md), which are local practice.
+    - **ECV bands:** this table is not the local bands, and it calls the published normal mean (about 26%) borderline. Use the bands on the [ECV calculator page](https://dfergs93.github.io/cardiac/ecv/), which are local practice.
 
     Sources: [SCMR protocols 2020](https://doi.org/10.1186/s12968-020-00607-1), [SCMR post-processing 2020](https://doi.org/10.1186/s12968-020-00610-6), [ESC 2023](https://doi.org/10.1093/eurheartj/ehad194), [AHA 2024](https://doi.org/10.1161/CIR.0000000000001240) and [the 2021 amyloidosis consensus](https://doi.org/10.1161/HCI.0000000000000029).
 

@@ -8,7 +8,7 @@ title: Cardiac Imaging Resources
 
 <div class="hero-buttons">
   <a href="calculators/" class="hero-btn primary">⚡ Open Calculators</a>
-  <a href="cardiac_mri/" class="hero-btn secondary">🧲 Cardiac MRI</a>
+  <a href="https://dfergs93.github.io/cardiac/cardiac-mri-sequences/" class="hero-btn secondary">🧲 Cardiac MRI</a>
 </div>
 
 ---
@@ -20,7 +20,7 @@ title: Cardiac Imaging Resources
       <p>Reporting tips, key measurements, and links to scan protocols</p>
     </div>
   </a>
-  <a href="cardiac_mri/" class="calc-landing-card">
+  <a href="https://dfergs93.github.io/cardiac/cardiac-mri-sequences/" class="calc-landing-card">
     <div>
       <h3>Cardiac MRI</h3>
       <p>Sequences, protocol guides, troubleshooting, and reporting</p>
@@ -41,7 +41,7 @@ title: Cardiac Imaging Resources
   <a href="calculators/" class="calc-landing-card">
     <div>
       <h3>Calculators</h3>
-      <p>ECV and Simplified Bernoulli</p>
+      <p>ECV, flow quantification and Simplified Bernoulli</p>
     </div>
   </a>
 </div>

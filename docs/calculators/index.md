@@ -10,7 +10,7 @@ Interactive tools for cardiac CT and MRI interpretation — runs locally in your
 
 <div class="calc-landing-grid">
 
-  <a class="calc-landing-card" href="ecv/">
+  <a class="calc-landing-card" href="https://dfergs93.github.io/cardiac/ecv/#calculator">
     <span class="calc-icon">🫀</span>
     <div>
       <h3>ECV Calculator</h3>
@@ -18,11 +18,11 @@ Interactive tools for cardiac CT and MRI interpretation — runs locally in your
     </div>
   </a>
 
-  <a class="calc-landing-card" href="flow/">
+  <a class="calc-landing-card" href="https://dfergs93.github.io/cardiac/flow-4d/#calculator">
     <span class="calc-icon">🌊</span>
     <div>
-      <h3>4D Flow Analysis</h3>
-      <p>Switched off after a check found errors that could change management (notice, 30 November 2026).</p>
+      <h3>Flow quantification</h3>
+      <p>Qp:Qs, Fontan collateral flow and regurgitant fractions from phase contrast or 4D flow, rebuilt on the new site.</p>
     </div>
   </a>
 
