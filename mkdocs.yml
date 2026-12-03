@@ -39,7 +39,7 @@ nav:
     - Overview & Sequences: https://dfergs93.github.io/cardiac/cardiac-mri-sequences/
     - Protocols:
       - All Protocols: https://dfergs93.github.io/cardiac/cardiac-mri-sequences/
-      - Cardiomyopathy: cardiac_mri/protocols/cardiomyopathy.md
+      - Cardiomyopathy: https://dfergs93.github.io/cardiac/cmr-cardiomyopathy/
       - Stress Perfusion: https://dfergs93.github.io/cardiac/cmr-stress-perfusion/
       - Congenital / 4D Flow: cardiac_mri/protocols/congenital_4dflow.md
       - Cardiac Masses: https://dfergs93.github.io/cardiac/cmr-masses/
@@ -82,6 +82,7 @@ plugins:
         'cardiac_mri/protocols/cardiac_masses.md': 'https://dfergs93.github.io/cardiac/cmr-masses/'
         'calculators/ecv.md': 'https://dfergs93.github.io/cardiac/ecv/'
         'calculators/flow.md': 'https://dfergs93.github.io/cardiac/flow-4d/'
+        'cardiac_mri/protocols/cardiomyopathy.md': 'https://dfergs93.github.io/cardiac/cmr-cardiomyopathy/'
 
 markdown_extensions:
   - admonition
