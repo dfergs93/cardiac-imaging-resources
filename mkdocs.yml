@@ -47,15 +47,15 @@ nav:
     - Grading Reference: https://dfergs93.github.io/cardiac/valve-grading/
   - Congenital HD:
     - Overview & Segmental Analysis: congenital/index.md
-    - Tetralogy of Fallot: congenital/tof.md
-    - D-Transposition (TGA): congenital/tga.md
-    - Congenitally Corrected Transposition (ccTGA): congenital/cctga.md
-    - Double Outlet Right Ventricle: congenital/dorv.md
+    - Tetralogy of Fallot: https://dfergs93.github.io/cardiac/tof/
+    - D-Transposition (TGA): https://dfergs93.github.io/cardiac/tga/
+    - Congenitally Corrected Transposition (ccTGA): https://dfergs93.github.io/cardiac/cctga/
+    - Double Outlet Right Ventricle: https://dfergs93.github.io/cardiac/dorv/
     - Atrial Septal Defect: https://dfergs93.github.io/cardiac/asd/
     - Ventricular Septal Defect: https://dfergs93.github.io/cardiac/vsd/
-    - Fontan Circulation: congenital/fontan.md
-    - Coarctation: congenital/coa.md
-    - Ebstein Anomaly: congenital/ebstein.md
+    - Fontan Circulation: https://dfergs93.github.io/cardiac/fontan/
+    - Coarctation: https://dfergs93.github.io/cardiac/coarctation/
+    - Ebstein Anomaly: https://dfergs93.github.io/cardiac/ebstein/
     - AVSD: https://dfergs93.github.io/cardiac/avsd/
   - Calculators:
     - Overview: calculators/index.md
@@ -87,6 +87,13 @@ plugins:
         'congenital/asd.md': 'https://dfergs93.github.io/cardiac/asd/'
         'congenital/vsd.md': 'https://dfergs93.github.io/cardiac/vsd/'
         'congenital/avsd.md': 'https://dfergs93.github.io/cardiac/avsd/'
+        'congenital/tof.md': 'https://dfergs93.github.io/cardiac/tof/'
+        'congenital/tga.md': 'https://dfergs93.github.io/cardiac/tga/'
+        'congenital/cctga.md': 'https://dfergs93.github.io/cardiac/cctga/'
+        'congenital/dorv.md': 'https://dfergs93.github.io/cardiac/dorv/'
+        'congenital/fontan.md': 'https://dfergs93.github.io/cardiac/fontan/'
+        'congenital/coa.md': 'https://dfergs93.github.io/cardiac/coarctation/'
+        'congenital/ebstein.md': 'https://dfergs93.github.io/cardiac/ebstein/'
 
 markdown_extensions:
   - admonition

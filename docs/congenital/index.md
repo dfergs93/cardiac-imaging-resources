@@ -60,15 +60,15 @@ CMR reporting template and reference for imaging pearls in common CHD entities.
 
 ## Individual Lesion Pages
 
-- [Tetralogy of Fallot (TOF)](tof.md)
-- [Transposition of the Great Arteries (TGA)](tga.md)
-- [Congenitally Corrected TGA (ccTGA)](cctga.md)
-- [Double Outlet Right Ventricle (DORV)](dorv.md)
+- [Tetralogy of Fallot (TOF)](https://dfergs93.github.io/cardiac/tof/)
+- [Transposition of the Great Arteries (TGA)](https://dfergs93.github.io/cardiac/tga/)
+- [Congenitally Corrected TGA (ccTGA)](https://dfergs93.github.io/cardiac/cctga/)
+- [Double Outlet Right Ventricle (DORV)](https://dfergs93.github.io/cardiac/dorv/)
 - [Atrial Septal Defect (ASD)](https://dfergs93.github.io/cardiac/asd/)
 - [Ventricular Septal Defect (VSD)](https://dfergs93.github.io/cardiac/vsd/)
-- [Fontan Circulation](fontan.md)
-- [Coarctation of the Aorta (CoA)](coa.md)
-- [Ebstein Anomaly](ebstein.md)
+- [Fontan Circulation](https://dfergs93.github.io/cardiac/fontan/)
+- [Coarctation of the Aorta (CoA)](https://dfergs93.github.io/cardiac/coarctation/)
+- [Ebstein Anomaly](https://dfergs93.github.io/cardiac/ebstein/)
 - [Atrioventricular Septal Defect (AVSD)](https://dfergs93.github.io/cardiac/avsd/)
 
 ---
