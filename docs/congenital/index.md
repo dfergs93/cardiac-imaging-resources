@@ -64,12 +64,12 @@ CMR reporting template and reference for imaging pearls in common CHD entities.
 - [Transposition of the Great Arteries (TGA)](tga.md)
 - [Congenitally Corrected TGA (ccTGA)](cctga.md)
 - [Double Outlet Right Ventricle (DORV)](dorv.md)
-- [Atrial Septal Defect (ASD)](asd.md)
-- [Ventricular Septal Defect (VSD)](vsd.md)
+- [Atrial Septal Defect (ASD)](https://dfergs93.github.io/cardiac/asd/)
+- [Ventricular Septal Defect (VSD)](https://dfergs93.github.io/cardiac/vsd/)
 - [Fontan Circulation](fontan.md)
 - [Coarctation of the Aorta (CoA)](coa.md)
 - [Ebstein Anomaly](ebstein.md)
-- [Atrioventricular Septal Defect (AVSD)](avsd.md)
+- [Atrioventricular Septal Defect (AVSD)](https://dfergs93.github.io/cardiac/avsd/)
 
 ---
 

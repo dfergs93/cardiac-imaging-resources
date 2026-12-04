@@ -41,7 +41,7 @@ nav:
       - All Protocols: https://dfergs93.github.io/cardiac/cardiac-mri-sequences/
       - Cardiomyopathy: https://dfergs93.github.io/cardiac/cmr-cardiomyopathy/
       - Stress Perfusion: https://dfergs93.github.io/cardiac/cmr-stress-perfusion/
-      - Congenital / 4D Flow: cardiac_mri/protocols/congenital_4dflow.md
+      - Congenital / 4D Flow: https://dfergs93.github.io/cardiac/cmr-congenital-4d-flow/
       - Cardiac Masses: https://dfergs93.github.io/cardiac/cmr-masses/
   - Valves:
     - Grading Reference: https://dfergs93.github.io/cardiac/valve-grading/
@@ -51,12 +51,12 @@ nav:
     - D-Transposition (TGA): congenital/tga.md
     - Congenitally Corrected Transposition (ccTGA): congenital/cctga.md
     - Double Outlet Right Ventricle: congenital/dorv.md
-    - Atrial Septal Defect: congenital/asd.md
-    - Ventricular Septal Defect: congenital/vsd.md
+    - Atrial Septal Defect: https://dfergs93.github.io/cardiac/asd/
+    - Ventricular Septal Defect: https://dfergs93.github.io/cardiac/vsd/
     - Fontan Circulation: congenital/fontan.md
     - Coarctation: congenital/coa.md
     - Ebstein Anomaly: congenital/ebstein.md
-    - AVSD: congenital/avsd.md
+    - AVSD: https://dfergs93.github.io/cardiac/avsd/
   - Calculators:
     - Overview: calculators/index.md
     - ECV: https://dfergs93.github.io/cardiac/ecv/
@@ -83,6 +83,10 @@ plugins:
         'calculators/ecv.md': 'https://dfergs93.github.io/cardiac/ecv/'
         'calculators/flow.md': 'https://dfergs93.github.io/cardiac/flow-4d/'
         'cardiac_mri/protocols/cardiomyopathy.md': 'https://dfergs93.github.io/cardiac/cmr-cardiomyopathy/'
+        'cardiac_mri/protocols/congenital_4dflow.md': 'https://dfergs93.github.io/cardiac/cmr-congenital-4d-flow/'
+        'congenital/asd.md': 'https://dfergs93.github.io/cardiac/asd/'
+        'congenital/vsd.md': 'https://dfergs93.github.io/cardiac/vsd/'
+        'congenital/avsd.md': 'https://dfergs93.github.io/cardiac/avsd/'
 
 markdown_extensions:
   - admonition
