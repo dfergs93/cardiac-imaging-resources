@@ -32,7 +32,7 @@ title: Cardiac Imaging Resources
       <p>Grading tables for stenosis/regurgitation; TAVR/TMVR/LAAO planning</p>
     </div>
   </a>
-  <a href="congenital/" class="calc-landing-card">
+  <a href="https://dfergs93.github.io/cardiac/chd-overview/" class="calc-landing-card">
     <div>
       <h3>Congenital HD</h3>
       <p>Key CHD entities with imaging pearls and MRI tips</p>

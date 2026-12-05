@@ -46,7 +46,7 @@ nav:
   - Valves:
     - Grading Reference: https://dfergs93.github.io/cardiac/valve-grading/
   - Congenital HD:
-    - Overview & Segmental Analysis: congenital/index.md
+    - Overview: https://dfergs93.github.io/cardiac/chd-overview/
     - Tetralogy of Fallot: https://dfergs93.github.io/cardiac/tof/
     - D-Transposition (TGA): https://dfergs93.github.io/cardiac/tga/
     - Congenitally Corrected Transposition (ccTGA): https://dfergs93.github.io/cardiac/cctga/
@@ -94,6 +94,7 @@ plugins:
         'congenital/fontan.md': 'https://dfergs93.github.io/cardiac/fontan/'
         'congenital/coa.md': 'https://dfergs93.github.io/cardiac/coarctation/'
         'congenital/ebstein.md': 'https://dfergs93.github.io/cardiac/ebstein/'
+        'congenital/index.md': 'https://dfergs93.github.io/cardiac/chd-overview/'
 
 markdown_extensions:
   - admonition
@@ -121,4 +122,3 @@ extra_javascript:
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
   - javascripts/calculators.js
-  - javascripts/segmental_analysis.js
